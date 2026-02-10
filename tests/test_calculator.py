@@ -16,8 +16,8 @@ class TestCalculator(unittest.TestCase):
    def test_divide(self):
     # COMPLETE HERE
     self.assertEqual(divide(5, 2), 2.5)
-    self.assertEqual(subtract(-1, 1), -1)
-    self.assertEqual(subtract(-1, -1), 1)
+    self.assertEqual(divide(-1, 1), -1)
+    self.assertEqual(divide(-1, -1), 1)
 
 if __name__ == '__main__':
    unittest.main()
